@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2 - Nada Salama 2320234708</title>
+</head>
+
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form action="/submit" method="POST" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend><strong>Personal Info</strong></legend>
+            <p>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" size="35" required placeholder="Enter full name">
+            </p>
+            <p>
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="male"> <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female"> <label for="female">Female</label>
+            </p>
+            <p>
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+            <p>
+                <label for="country">Country:</label><br>
+                <select id="country" name="country" required>
+                    <option value="">-- Choose Country --</option>
+                    <option value="palestine">Palestine</option>
+                    <option value="egypt">Egypt</option>
+                    <option value="syria">Syria</option>
+                    <option value="jordan">Jordan</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Account Info</strong></legend>
+            <p>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" size="35" required placeholder="example@domain.com">
+            </p>
+            <p>
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" size="25" required placeholder="Min 8 characters">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Skills & Experience</strong></legend>
+            <p>
+                <label>Skills (Choose all that apply):</label><br>
+                <input type="checkbox" name="skills[]" value="html" id="html"> <label for="html">HTML5</label><br>
+                <input type="checkbox" name="skills[]" value="python" id="py"> <label for="py">Python</label><br>
+                <input type="checkbox" name="skills[]" value="js" id="js"> <label for="js">JavaScript</label>
+            </p>
+            <p>
+                <label for="level">Experience Level:</label><br>
+                <input type="range" id="level" name="level" min="0" max="10">
+            </p>
+            <p>
+                <label for="cv">Upload CV (PDF/JPG):</label><br>
+                <input type="file" id="cv" name="file" accept=".pdf,.jpg,.png" required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend><strong>Additional Info</strong></legend>
+            <p>
+                <label for="msg">Message:</label><br>
+                <textarea id="msg" name="message" rows="4" cols="40"
+                    placeholder="Write your message here..."></textarea>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Register Now</button>
+            <button type="reset">Clear Form</button>
+        </p>
+
+    </form>
+
+</body>
+
+</html>
